@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "varmaan-decide"
+version = "0.1.0"
+description = "Zero-config local safety guard, secret redactor, and calibrated model router for AI coding agents."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+authors = [{ name = "Zeros-CodeXD" }]
+keywords = ["llm", "router", "firewall", "prompt-injection", "claude-code", "codex", "mcp", "security"]
+dependencies = []
+
+[project.optional-dependencies]
+lite = ["onnxruntime>=1.18", "tokenizers>=0.19", "numpy>=1.26"]
+train = ["torch>=2.3", "transformers>=4.44", "datasets>=2.20", "peft>=0.12", "scikit-learn>=1.5"]
+
+[project.scripts]
+varmaan-decide = "varmaan_decide.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["varmaan_decide*", "bench*"]

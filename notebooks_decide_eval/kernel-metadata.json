@@ -1,0 +1,15 @@
+{
+  "id": "zerosg5/varmaan-decide-onnx-cpu-check",
+  "title": "Varmaan Decide ONNX CPU Check",
+  "code_file": "Varmaan_Decide_ONNX_Check.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["zerosg5/varmaan-decide-deberta-v3-large"],
+  "model_sources": []
+}

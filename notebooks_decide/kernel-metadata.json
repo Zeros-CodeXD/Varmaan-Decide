@@ -1,0 +1,15 @@
+{
+  "id": "zerosg5/varmaan-decide-deberta-v3-large",
+  "title": "Varmaan Decide DeBERTa-v3-Large",
+  "code_file": "Varmaan_Decide_Train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["zerosg5/varmaan-decide-code"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
